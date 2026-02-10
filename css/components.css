@@ -1,0 +1,49 @@
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:disabled {
+    background-color: gray;
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+}
+.badge {
+    padding: 4px 8px;
+    font-size: 12px;
+    color: white;
+    border-radius: 10px;
+}
+.active {
+    background-color: green;
+}
+.completed {
+    background-color: gray;
+}
+.pending {
+    background-color: orange;
+}
+.submitted {
+    background-color: green;
+}
+.late {
+    background-color: red;
+}
